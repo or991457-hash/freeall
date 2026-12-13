@@ -8,9 +8,23 @@ Ye file baad me continue karne ke liye hai. Isme koi password ya secret save nah
 - Admin panel ready at `/admin`
 - Ad-gated download flow ready
 - Node server ready
+- **Live public HTTPS URL (temporary tunnel):** `https://hcdsmo-ip-103-170-152-71.tunnelmole.net`
+  - The current URL is always stored in `public-url.txt` inside the project folder.
+  - It changes if the tunnel restarts and stops when the process/device stops.
 - Dockerfile + `render.yaml` ready
-- Local git repo initialized
+- GitHub repo: `https://github.com/or991457-hash/freeall`
 - Latest commit: `Build freeall directory with admin panel and ad-gated downloads`
+
+## Public link restart karna ho
+
+```bash
+cd /data/user/0/ai.antigem/files/home/projects/free-all-apps
+ADMIN_PASSWORD='apna-strong-password' bash public.sh
+```
+
+Ye server + tunnel dono chalayega aur naya public URL print karega. Ctrl+C se band hota hai.
+
+> Permanent URL ke liye Render par deploy karna padega (neeche steps).
 
 ## Project location
 

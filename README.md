@@ -39,6 +39,18 @@ Optional environment variables:
 PORT=8000 HOST=0.0.0.0 ADMIN_PASSWORD='...' node server.js
 ```
 
+### Public HTTPS link (quick)
+
+For a shareable HTTPS URL without any hosting account:
+
+```bash
+ADMIN_PASSWORD='choose-a-strong-password' bash public.sh
+```
+
+The script starts the server, opens a Tunnelmole HTTPS tunnel, prints the public URL, and writes it to `public-url.txt`. It also reconnects automatically if the tunnel drops. Keep the terminal open — closing it takes the site offline. This is a demo-grade tunnel, not a permanent deployment.
+
+For a permanent site see [DEPLOYMENT.md](DEPLOYMENT.md).
+
 ### Static-only mode
 
 You can still open `index.html` directly or serve it with `python3 -m http.server`. In that mode the catalogue falls back to the built-in list in `app.js`, and the ad gate uses the default settings. Changes made in the admin panel will not be available.
@@ -174,11 +186,10 @@ your-domain.com {
 For a quick demo only:
 
 ```bash
-ADMIN_PASSWORD='strong-password' HOST=0.0.0.0 node server.js
-npx localtunnel --port 8000
+ADMIN_PASSWORD='strong-password' bash public.sh
 ```
 
-The URL dies when the terminal, phone, or server process stops. Never use the development password on a public URL.
+That uses Tunnelmole and prints a `https://…tunnelmole.net` URL. The URL changes if the tunnel restarts, and it dies when the terminal, phone, or server process stops. Never use the development password on a public URL.
 
 ### Public launch checklist
 
