@@ -4,3 +4,4 @@ data/*.tmp
 node_modules
 npm-debug.log
 public-url.txt
+.admin-password.txt
