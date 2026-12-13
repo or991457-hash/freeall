@@ -1,0 +1,14 @@
+{
+  "name": "freeall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A curated free and open-source Android app directory with an admin panel and ad-gated downloads.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T07:31:24.161Z",
+  "settings": {
+    "siteName": "freeall",
+    "ad": {
+      "enabled": true,
+      "duration": 5,
+      "label": "Sponsored",
+      "headline": "Your next favorite app is one short break away.",
+      "body": "This ad keeps freeall free for everyone. No sign-up, no tricks — just good apps.",
+      "ctaText": "Explore F-Droid",
+      "ctaUrl": "https://f-droid.org/",
+      "imageUrl": "",
+      "accent": "#d7ff64"
+    }
+  },
+  "apps": [
+    {
+      "id": "fdroid",
+      "name": "F-Droid",
+      "developer": "F-Droid Limited",
+      "category": "Essentials",
+      "categoryKey": "essentials",
+      "tagline": "The app store built for free and open-source Android apps.",
+      "description": "F-Droid is a community-run app store that only ships free and open-source software. Browse thousands of apps, install them without an account, and get automatic updates — no ads, no tracking, no strings attached.",
+      "rating": 4.6,
+      "downloads": "10M+",
+      "size": "12 MB",
+      "version": "1.22",
+      "license": "GPLv3",
+      "updated": "May 2026",
+      "color1": "#1e88e5",
+      "color2": "#5bb8ff",
+      "icon": "package",
+      "featured": true,
+      "added": 20260510,
+      "features": [
+        "Curated open-source catalogue",
+        "No account or tracking",
+        "Automatic app updates",
+        "Reproducible builds for many apps"
+      ],
+      "tags": [
+        "App store",
+        "Open source",
+        "No account"
+      ],
+      "url": "https://f-droid.org/"
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "developer": "Mozilla",
+      "category": "Essentials",
+      "categoryKey": "essentials",
+      "tagline": "Fast, private browsing backed by a nonprofit.",
+      "description": "Firefox for Android brings a clean browsing experience with strong tracking protection, private tabs, and a browser engine that isn't owned by an ad company. Sync bookmarks and passwords privately across devices if you want — or don't.",
+      "rating": 4.3,
+      "downloads": "1B+",
+      "size": "92 MB",
+      "version": "141.0",
+      "license": "MPL 2.0",
+      "updated": "Jun 2026",
+      "color1": "#ff7139",
+      "color2": "#ffb03a",
+      "icon": "browser",
+      "featured": true,
+      "added": 20260602,
+      "features": [
+        "Enhanced tracking protection",
+        "Private browsing mode",
+        "Optional cross-device sync",
+        "Open-source engine"
+      ],
+      "tags": [
+        "Browser",
+        "Privacy",
+        "Nonprofit"
+      ],
+      "url": "https://www.mozilla.org/firefox/browsers/mobile/android/"
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "developer": "Signal Foundation",
+      "category": "Privacy",
+      "categoryKey": "privacy",
+      "tagline": "Private messaging that actually keeps its promises.",
+      "description": "Signal is a nonprofit messaging app with end-to-end encryption switched on by default. Send texts, make calls, share photos, and start group chats without ads, tracking, or a data-hungry business model.",
+      "rating": 4.7,
+      "downloads": "100M+",
+      "size": "78 MB",
+      "version": "7.42",
+      "license": "GPLv3",
+      "updated": "Jun 2026",
+      "color1": "#3a76f0",
+      "color2": "#8db2ff",
+      "icon": "chat",
+      "featured": true,
+      "added": 20260608,
+      "features": [
+        "End-to-end encryption by default",
+        "No ads or tracking",
+        "Group chats and calls",
+        "Disappearing messages"
+      ],
+      "tags": [
+        "Messaging",
+        "Encrypted",
+        "Nonprofit"
+      ],
+      "url": "https://signal.org/download/android/"
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "developer": "Bitwarden Inc.",
+      "category": "Privacy",
+      "categoryKey": "privacy",
+      "tagline": "An open-source password manager for every device.",
+      "description": "Bitwarden keeps your logins, passkeys, cards, and notes in an encrypted vault. The apps and server code are open source, the free plan covers unlimited passwords, and you can self-host if you like to own the whole stack.",
+      "rating": 4.6,
+      "downloads": "5M+",
+      "size": "42 MB",
+      "version": "2026.5",
+      "license": "GPLv3",
+      "updated": "May 2026",
+      "color1": "#175ddc",
+      "color2": "#4c8dff",
+      "icon": "key",
+      "featured": true,
+      "added": 20260522,
+      "features": [
+        "Unlimited passwords on the free plan",
+        "End-to-end encrypted vault",
+        "Passkeys and autofill",
+        "Open-source and self-hostable"
+      ],
+      "tags": [
+        "Passwords",
+        "Security",
+        "Open source"
+      ],
+      "url": "https://bitwarden.com/download/"
+    },
+    {
+      "id": "keepassdx",
+      "name": "KeePassDX",
+      "developer": "Kunzisoft",
+      "category": "Privacy",
+      "categoryKey": "privacy",
+      "tagline": "A beautiful offline vault for your passwords.",
+      "description": "KeePassDX is a modern Android client for the KeePass database format. Your encrypted vault stays on your device — no subscription, no cloud account, no one else holding the keys. Pair it with Syncthing if you want to sync safely.",
+      "rating": 4.5,
+      "downloads": "1M+",
+      "size": "24 MB",
+      "version": "4.3",
+      "license": "GPLv3",
+      "updated": "Apr 2026",
+      "color1": "#26a65b",
+      "color2": "#72e09e",
+      "icon": "lock",
+      "featured": false,
+      "added": 20260426,
+      "features": [
+        "Offline KeePass-compatible database",
+        "Fingerprint and key-file unlock",
+        "Material You theming",
+        "No subscription or account"
+      ],
+      "tags": [
+        "Passwords",
+        "Offline",
+        "KeePass"
+      ],
+      "url": "https://www.keepassdx.com/"
+    },
+    {
+      "id": "aegis",
+      "name": "Aegis Authenticator",
+      "developer": "Beem Development",
+      "category": "Privacy",
+      "categoryKey": "privacy",
+      "tagline": "Two-factor codes without the cloud.",
+      "description": "Aegis keeps your one-time password tokens encrypted on your phone. It supports TOTP and HOTP, lets you back up your vault, and includes a polished searchable interface. No online account, no sync service, no lock-in.",
+      "rating": 4.7,
+      "downloads": "500K+",
+      "size": "12 MB",
+      "version": "3.2",
+      "license": "GPLv3",
+      "updated": "Mar 2026",
+      "color1": "#f5a623",
+      "color2": "#ffd479",
+      "icon": "shieldKey",
+      "featured": false,
+      "added": 20260318,
+      "features": [
+        "Encrypted local vault",
+        "TOTP and HOTP support",
+        "Manual encrypted backups",
+        "Import from other authenticators"
+      ],
+      "tags": [
+        "2FA",
+        "Security",
+        "Offline"
+      ],
+      "url": "https://getaegis.app/"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC for Android",
+      "developer": "VideoLAN",
+      "category": "Media",
+      "categoryKey": "media",
+      "tagline": "Plays everything. Watches nothing.",
+      "description": "VLC is the famously flexible media player that opens almost any video or audio format without extra codecs. It handles local files, network streams, subtitles, and audio tracks with zero ads and zero telemetry.",
+      "rating": 4.8,
+      "downloads": "300M+",
+      "size": "58 MB",
+      "version": "3.6.4",
+      "license": "GPLv2",
+      "updated": "Jun 2026",
+      "color1": "#ff6b00",
+      "color2": "#ffb03a",
+      "icon": "play",
+      "featured": true,
+      "added": 20260611,
+      "features": [
+        "Plays virtually every format",
+        "Subtitles and multiple audio tracks",
+        "Network streams and local files",
+        "No ads or tracking"
+      ],
+      "tags": [
+        "Video player",
+        "Music",
+        "Offline"
+      ],
+      "url": "https://www.videolan.org/vlc/download-android.html"
+    },
+    {
+      "id": "organicmaps",
+      "name": "Organic Maps",
+      "developer": "Organic Maps OÜ",
+      "category": "Navigation",
+      "categoryKey": "navigation",
+      "tagline": "Offline maps and navigation, minus the noise.",
+      "description": "Organic Maps is a privacy-first map app powered by OpenStreetMap. Download a region once and get detailed maps, walking and cycling routes, and turn-by-turn navigation without ads, accounts, or a constant connection.",
+      "rating": 4.8,
+      "downloads": "10M+",
+      "size": "70 MB",
+      "version": "2026.06",
+      "license": "Apache 2.0",
+      "updated": "Jun 2026",
+      "color1": "#2e7d32",
+      "color2": "#7bd47f",
+      "icon": "map",
+      "featured": false,
+      "added": 20260609,
+      "features": [
+        "Fully offline maps",
+        "Turn-by-turn navigation",
+        "OpenStreetMap-powered data",
+        "No ads, tracking, or account"
+      ],
+      "tags": [
+        "Offline maps",
+        "Navigation",
+        "Privacy"
+      ],
+      "url": "https://organicmaps.app/"
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "developer": "AntennaPod e.V.",
+      "category": "Media",
+      "categoryKey": "media",
+      "tagline": "A podcast player built by listeners, not advertisers.",
+      "description": "AntennaPod is a powerful, open-source podcast manager with no ads and no recommendation algorithm. Subscribe with RSS, choose your playback speed, create queues, and sync across devices with a compatible sync service.",
+      "rating": 4.7,
+      "downloads": "3M+",
+      "size": "20 MB",
+      "version": "3.8",
+      "license": "GPLv3",
+      "updated": "May 2026",
+      "color1": "#c2185b",
+      "color2": "#ff6f9c",
+      "icon": "podcast",
+      "featured": false,
+      "added": 20260524,
+      "features": [
+        "Open RSS podcast subscriptions",
+        "Variable playback speed",
+        "Queues and smart downloads",
+        "No ads or recommendations"
+      ],
+      "tags": [
+        "Podcasts",
+        "RSS",
+        "Offline"
+      ],
+      "url": "https://antennapod.org/"
+    },
+    {
+      "id": "element",
+      "name": "Element",
+      "developer": "Element Matrix Services",
+      "category": "Communication",
+      "categoryKey": "communication",
+      "tagline": "Secure chat on an open network you can own.",
+      "description": "Element is a messenger built on Matrix, an open protocol for decentralized communication. Chat one-to-one or in groups, make calls, and choose a server — including one you host yourself. End-to-end encryption is available by default.",
+      "rating": 4.1,
+      "downloads": "10M+",
+      "size": "62 MB",
+      "version": "1.11",
+      "license": "Apache 2.0",
+      "updated": "Jun 2026",
+      "color1": "#0dbd8b",
+      "color2": "#58f0c1",
+      "icon": "chat",
+      "featured": false,
+      "added": 20260604,
+      "features": [
+        "Decentralized Matrix network",
+        "End-to-end encrypted rooms",
+        "Calls and file sharing",
+        "Self-hostable servers"
+      ],
+      "tags": [
+        "Messaging",
+        "Matrix",
+        "Encrypted"
+      ],
+      "url": "https://element.io/download"
+    },
+    {
+      "id": "jitsi",
+      "name": "Jitsi Meet",
+      "developer": "Jitsi community",
+      "category": "Communication",
+      "categoryKey": "communication",
+      "tagline": "Free video calls with no account and no time limit.",
+      "description": "Jitsi Meet spins up a video room in seconds. No sign-up, no meeting caps, no forced plugins. Create a room, share the link, and talk. The apps are open source and you can even run your own server.",
+      "rating": 4.2,
+      "downloads": "10M+",
+      "size": "81 MB",
+      "version": "24.8",
+      "license": "Apache 2.0",
+      "updated": "May 2026",
+      "color1": "#0056d2",
+      "color2": "#6aa8ff",
+      "icon": "video",
+      "featured": false,
+      "added": 20260512,
+      "features": [
+        "No account or time limits",
+        "Screen sharing and chat",
+        "End-to-end encryption option",
+        "Self-hostable infrastructure"
+      ],
+      "tags": [
+        "Video calls",
+        "Meetings",
+        "Open source"
+      ],
+      "url": "https://jitsi.org/jitsi-meet/"
+    },
+    {
+      "id": "kdeconnect",
+      "name": "KDE Connect",
+      "developer": "KDE Community",
+      "category": "Tools",
+      "categoryKey": "tools",
+      "tagline": "Make your phone and computer best friends.",
+      "description": "KDE Connect links your Android phone to your Linux, Windows, or macOS desktop over your local network. Send files, share the clipboard, control media, see notifications, and use your phone as a remote — all without routing data through a cloud.",
+      "rating": 4.4,
+      "downloads": "5M+",
+      "size": "23 MB",
+      "version": "1.34",
+      "license": "GPLv2",
+      "updated": "Jun 2026",
+      "color1": "#1d99f3",
+      "color2": "#6ec8ff",
+      "icon": "devices",
+      "featured": false,
+      "added": 20260601,
+      "features": [
+        "Local-network file transfer",
+        "Shared clipboard and notifications",
+        "Media remote control",
+        "No cloud account needed"
+      ],
+      "tags": [
+        "Desktop sync",
+        "File sharing",
+        "Local"
+      ],
+      "url": "https://kdeconnect.kde.org/"
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "developer": "Syncthing Foundation",
+      "category": "Tools",
+      "categoryKey": "tools",
+      "tagline": "Your files, synced directly between your devices.",
+      "description": "Syncthing keeps folders in sync across phones, laptops, and servers without a central cloud. Transfers are encrypted and happen directly between your devices. It's a little technical, and completely worth it.",
+      "rating": 4.5,
+      "downloads": "1M+",
+      "size": "18 MB",
+      "version": "1.29",
+      "license": "MPL 2.0",
+      "updated": "May 2026",
+      "color1": "#0891b2",
+      "color2": "#67e8f9",
+      "icon": "sync",
+      "featured": false,
+      "added": 20260506,
+      "features": [
+        "Peer-to-peer encrypted sync",
+        "No central cloud storage",
+        "Works across desktop and mobile",
+        "Open-source and self-owned"
+      ],
+      "tags": [
+        "File sync",
+        "P2P",
+        "Encrypted"
+      ],
+      "url": "https://syncthing.net/downloads/"
+    },
+    {
+      "id": "termux",
+      "name": "Termux",
+      "developer": "Termux community",
+      "category": "Tools",
+      "categoryKey": "tools",
+      "tagline": "A real Linux terminal in your pocket.",
+      "description": "Termux is a terminal emulator and Linux environment for Android. Install packages, write scripts, run Python or Node, and carry a surprisingly capable command line with you. No root required for most workflows.",
+      "rating": 4.5,
+      "downloads": "10M+",
+      "size": "112 MB",
+      "version": "0.119",
+      "license": "Apache 2.0",
+      "updated": "Apr 2026",
+      "color1": "#202a36",
+      "color2": "#64748b",
+      "icon": "terminal",
+      "featured": true,
+      "added": 20260430,
+      "features": [
+        "Full Linux terminal environment",
+        "Package manager with many tools",
+        "Python, Node, Git, and more",
+        "No root required for most tasks"
+      ],
+      "tags": [
+        "Terminal",
+        "Linux",
+        "Developer"
+      ],
+      "url": "https://termux.dev/en/"
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "developer": "Wikimedia Foundation",
+      "category": "Essentials",
+      "categoryKey": "essentials",
+      "tagline": "The world's knowledge, ad-free and offline-friendly.",
+      "description": "The official Wikipedia app gives you millions of articles in a clean reading experience. Save articles for offline reading, explore topics, and search in dozens of languages — with no ads and no account required.",
+      "rating": 4.5,
+      "downloads": "50M+",
+      "size": "31 MB",
+      "version": "2.7",
+      "license": "Apache 2.0",
+      "updated": "Jun 2026",
+      "color1": "#2b2d31",
+      "color2": "#777b84",
+      "icon": "globe",
+      "featured": false,
+      "added": 20260607,
+      "features": [
+        "Millions of articles",
+        "Save pages for offline reading",
+        "Dozens of languages",
+        "No ads or account needed"
+      ],
+      "tags": [
+        "Knowledge",
+        "Offline",
+        "Ad-free"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=org.wikipedia&hl=en"
+    },
+    {
+      "id": "lawnchair",
+      "name": "Lawnchair",
+      "developer": "Lawnchair Team",
+      "category": "Personalization",
+      "categoryKey": "personalization",
+      "tagline": "A clean, customisable home screen that stays out of your way.",
+      "description": "Lawnchair is a lightweight, open-source launcher with the polish of a premium home screen. Tweak the grid, icons, gestures, and search bar; enjoy smooth animations; and keep your setup private.",
+      "rating": 4.3,
+      "downloads": "5M+",
+      "size": "16 MB",
+      "version": "14",
+      "license": "GPLv3",
+      "updated": "Feb 2026",
+      "color1": "#7c3aed",
+      "color2": "#c084fc",
+      "icon": "grid",
+      "featured": false,
+      "added": 20260222,
+      "features": [
+        "Customisable home grid and dock",
+        "Icon packs and gestures",
+        "Smooth, lightweight animations",
+        "No ads or data collection"
+      ],
+      "tags": [
+        "Launcher",
+        "Customisation",
+        "Minimal"
+      ],
+      "url": "https://lawnchair.app/"
+    }
+  ]
+}

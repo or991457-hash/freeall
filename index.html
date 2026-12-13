@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>freeall — Great apps. Zero price tag.</title>
+  <meta name="description" content="Discover handpicked free and open-source Android apps. No mods, no cracks, no sketchy files — just official downloads." />
+  <meta name="theme-color" content="#07080a" />
+  <meta property="og:title" content="freeall — Great apps. Zero price tag." />
+  <meta property="og:description" content="A handpicked library of free and open-source Android apps with official download links." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="freeall — Great apps. Zero price tag." />
+  <meta name="twitter:description" content="Free and open-source Android apps. No mods, no cracks, no sketchy downloads." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d7ff64'/%3E%3Cpath d='M20 40 32 18l12 22H20Z' fill='%2307080a'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%2307080a'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <noscript>
+    <style>
+      .reveal, .app-card { opacity: 1 !important; transform: none !important; }
+      #appGrid { display: none; }
+      .no-script-note { display: block !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="page-glow glow-a" aria-hidden="true"></div>
+  <div class="page-glow glow-b" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="freeall home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M7 23 16 6l9 17H7Z" fill="currentColor"/>
+            <circle cx="16" cy="24.5" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">freeall<span>.</span></span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#apps">Discover</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="search-shortcut" id="navSearchBtn" type="button" aria-label="Search apps">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Search apps</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <a class="nav-cta" href="#apps">Browse apps <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow reveal">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>100% free</span>
+          <span class="eyebrow-sep" aria-hidden="true"></span>
+          <span>Open source</span>
+          <span class="eyebrow-sep" aria-hidden="true"></span>
+          <span>Official links</span>
+        </div>
+
+        <h1 class="reveal">Great apps.<br /><span class="gradient-text">Zero price tag.</span></h1>
+
+        <p class="hero-lede reveal">A handpicked library of brilliant Android apps that cost nothing and respect your privacy. No mods. No cracks. No sketchy downloads.</p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#apps">
+            Explore the collection
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#how">
+            <span class="play-dot" aria-hidden="true"></span>
+            How it works
+          </a>
+        </div>
+
+        <div class="hero-proof reveal">
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar avatar-1">A</span>
+            <span class="avatar avatar-2">M</span>
+            <span class="avatar avatar-3">R</span>
+            <span class="avatar avatar-4">+</span>
+          </div>
+          <p><strong><span id="heroAppCount">16</span> handpicked apps</strong><span>and a growing collection</span></p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+
+        <div class="phone-shell">
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-status">
+                <span>9:41</span>
+                <span class="status-icons">
+                  <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+                  <svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 1 4.7A10 10 0 0 1 15 4.7L8 11.5Z"/></svg>
+                  <svg viewBox="0 0 24 12" fill="none"><rect x=".8" y=".8" width="19" height="10.4" rx="3" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="3" width="12" height="6" rx="1.5" fill="currentColor"/><path d="M22 4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+
+              <div class="mock-brand-row">
+                <span class="mock-brand">freeall<span>.</span></span>
+                <span class="mock-bell">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M6 9a6 6 0 0 1 12 0c0 7 2.5 7 2.5 7h-17S6 16 6 9Z" stroke="currentColor" stroke-width="1.7"/><path d="M10 20h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+
+              <p class="mock-hello">Good morning, Aarav</p>
+              <p class="mock-heading">Find your next<br />favorite app.</p>
+
+              <div class="mock-search">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span>Search <span id="mockAppCount">16</span> apps</span>
+              </div>
+
+              <div class="mock-feature-card">
+                <span class="mock-feature-icon">
+                  <svg viewBox="0 0 32 32" fill="none"><path d="M16 27s8-7.6 8-14a8 8 0 1 0-16 0c0 6.4 8 14 8 14Z" fill="#0b1508"/><circle cx="16" cy="13" r="3" fill="#c8ff5e"/></svg>
+                </span>
+                <span class="mock-feature-text"><strong>Organic Maps</strong><small>Offline maps. Zero ads.</small></span>
+                <span class="mock-get">Get</span>
+              </div>
+
+              <div class="mock-row-head">
+                <strong>Trending now</strong>
+                <span>See all</span>
+              </div>
+
+              <div class="mock-list">
+                <div class="mock-list-item">
+                  <span class="mock-app-icon icon-blue">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" stroke="currentColor" stroke-width="1.7"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9" stroke="currentColor" stroke-width="1.7"/></svg>
+                  </span>
+                  <span class="mock-app-text"><strong>F-Droid</strong><small>Open app store</small></span>
+                  <span class="mock-rating">4.6</span>
+                </div>
+                <div class="mock-list-item">
+                  <span class="mock-app-icon icon-orange">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l10-6.5L8 5.5Z" fill="currentColor"/></svg>
+                  </span>
+                  <span class="mock-app-text"><strong>VLC</strong><small>Plays everything</small></span>
+                  <span class="mock-rating">4.8</span>
+                </div>
+                <div class="mock-list-item">
+                  <span class="mock-app-icon icon-purple">
+                    <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="15" r="1.7" fill="currentColor"/></svg>
+                  </span>
+                  <span class="mock-app-text"><strong>Bitwarden</strong><small>Passwords, secured</small></span>
+                  <span class="mock-rating">4.6</span>
+                </div>
+              </div>
+
+              <div class="mock-tabbar">
+                <span class="is-active"><svg viewBox="0 0 24 24" fill="none"><path d="m4 10 8-7 8 7v10a1 1 0 0 1-1 1h-5v-7h-4v7H5a1 1 0 0 1-1-1V10Z" fill="currentColor"/></svg></span>
+                <span><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+                <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5c0 5.1-7 9.5-7 9.5Z" stroke="currentColor" stroke-width="1.8"/></svg></span>
+                <span><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 20a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              </div>
+            </div>
+            <span class="phone-glare" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="float-card float-rating">
+          <span class="float-icon float-icon-star">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 5.9 6.6.9-4.8 4.6 1.2 6.5L12 17.3l-5.9 3.1 1.2-6.5L2.5 9.3l6.6-.9L12 2.5Z"/></svg>
+          </span>
+          <span class="float-copy"><strong>4.7 average</strong><small>Curated with care</small></span>
+        </div>
+
+        <div class="float-card float-safe">
+          <span class="float-icon float-icon-check">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s8-3.5 8-10V5.5L12 2.5 4 5.5V11c0 6.5 8 10 8 10Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.5 11.5 2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="float-copy"><strong>Official sources</strong><small>No files hosted here</small></span>
+        </div>
+
+        <div class="float-pill float-open">
+          <span class="float-pill-dot" aria-hidden="true"></span>
+          Open source first
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip container reveal" aria-label="Our promise">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s8-3.5 8-10V5.5L12 2.5 4 5.5V11c0 6.5 8 10 8 10Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.5 11.5 2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Official sources only</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
+        <span>No accounts. No paywalls.</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 8 3 12l5 4M16 8l5 4-5 4M14 4l-4 16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Open-source preferred</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m7 7 10 10M17 7 7 17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>Zero trackers on our side</span>
+      </div>
+    </section>
+
+    <section class="apps-section container" id="apps">
+      <div class="section-heading">
+        <div>
+          <span class="kicker reveal">The library</span>
+          <h2 class="reveal">Find your next<br />favorite app.</h2>
+        </div>
+        <p class="reveal">Every app is free to use and links straight to its official project page. Search, filter, and find your fit.</p>
+      </div>
+
+      <div class="app-toolbar reveal">
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="sr-only">Search apps</span>
+          <input id="searchInput" type="search" placeholder="Search apps, categories, or vibes…" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <div class="toolbar-end">
+          <span class="result-count" id="resultCount">16 apps</span>
+          <label class="sort-field">
+            <span class="sr-only">Sort apps</span>
+            <select id="sortSelect">
+              <option value="featured">Featured first</option>
+              <option value="rating">Top rated</option>
+              <option value="name">A–Z</option>
+              <option value="newest">Newest</option>
+            </select>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-row reveal">
+        <div class="category-chips" id="categoryChips" role="group" aria-label="Filter by category"></div>
+        <button class="reset-filter" id="resetFilter" type="button">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2M6 6l.7 10h6.6L14 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Reset
+        </button>
+      </div>
+
+      <noscript>
+        <div style="padding:28px;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:#101217;color:#9ba0a9;font-size:13px;line-height:1.7">
+          Enable JavaScript to browse and filter the app library. You can still visit the official project pages directly:
+          <a href="https://f-droid.org/" style="color:#d7ff64">F-Droid</a>,
+          <a href="https://www.videolan.org/vlc/download-android.html" style="color:#d7ff64">VLC</a>,
+          <a href="https://organicmaps.app/" style="color:#d7ff64">Organic Maps</a>.
+        </div>
+      </noscript>
+
+      <div class="app-grid" id="appGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="18" cy="18" r="10" stroke="currentColor" stroke-width="2.2"/><path d="m26 26 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 18h8M18 14v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3>No apps found</h3>
+        <p>Try a different search or clear the filters. Your next favorite is probably one tap away.</p>
+        <button class="btn btn-primary" id="emptyReset" type="button">Show all apps</button>
+      </div>
+    </section>
+
+    <section class="spotlight container">
+      <div class="spotlight-card reveal">
+        <div class="spotlight-copy">
+          <div class="spotlight-badge"><span class="pulse-dot"></span> App of the week</div>
+          <h2>Lost? <span class="muted-heading">Never again.</span></h2>
+          <p>Organic Maps gives you detailed offline maps, turn-by-turn navigation, and zero ads. Download a region, switch on airplane mode, and go.</p>
+          <ul class="spotlight-list">
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="m4 10.5 4 4 8-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Works fully offline</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="m4 10.5 4 4 8-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>No ads, no tracking</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="m4 10.5 4 4 8-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Community-powered map data</li>
+          </ul>
+          <div class="spotlight-actions">
+            <a class="btn btn-light" href="https://organicmaps.app/" target="_blank" rel="noopener noreferrer" data-download-id="organicmaps">Get Organic Maps <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <span class="spotlight-note">Free · Open source · 70 MB</span>
+          </div>
+        </div>
+        <div class="spotlight-visual" aria-hidden="true">
+          <div class="map-card">
+            <div class="map-toolbar">
+              <span class="map-search"><svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Where to?</span>
+              <span class="map-avatar">A</span>
+            </div>
+            <div class="map-surface">
+              <span class="road road-1"></span>
+              <span class="road road-2"></span>
+              <span class="road road-3"></span>
+              <span class="road road-4"></span>
+              <span class="park park-1"></span>
+              <span class="park park-2"></span>
+              <span class="water"></span>
+              <span class="map-pin pin-a"><span></span></span>
+              <span class="map-pin pin-b"><span></span></span>
+              <span class="map-route"></span>
+              <div class="map-bottom-card">
+                <span class="map-app-icon">
+                  <svg viewBox="0 0 32 32" fill="none"><path d="M16 27s8-7.6 8-14a8 8 0 1 0-16 0c0 6.4 8 14 8 14Z" fill="#0b1508"/><circle cx="16" cy="13" r="3" fill="#c8ff5e"/></svg>
+                </span>
+                <span class="map-bottom-copy"><strong>Organic Maps</strong><small>Your city, even offline</small></span>
+                <span class="map-bottom-star">★ 4.8</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-float-chip chip-offline"><span class="chip-dot"></span> Offline ready</div>
+          <div class="map-float-chip chip-free">$0 forever</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section container" id="how">
+      <div class="section-heading how-heading">
+        <div>
+          <span class="kicker reveal">Zero friction</span>
+          <h2 class="reveal">Three taps.<br />That's it.</h2>
+        </div>
+        <p class="reveal">No sign-up, no mystery files, no 47-step funnels. Just a clean route from discovery to download.</p>
+      </div>
+
+      <div class="how-grid">
+        <article class="how-card reveal">
+          <span class="step-number">01</span>
+          <div class="how-icon">
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="14" cy="14" r="8" stroke="currentColor" stroke-width="2"/><path d="m20 20 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10.5 14h7M14 10.5v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Pick an app</h3>
+          <p>Search the collection or browse by category. Every listing tells you the size, license, and what makes it worth your time.</p>
+        </article>
+
+        <article class="how-card reveal">
+          <span class="step-number">02</span>
+          <div class="how-icon">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M16 5v18M9 16l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 27h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Go official</h3>
+          <p>Tap “Get app” and we take you straight to the developer's official page. We never host, mirror, or repackage APK files.</p>
+        </article>
+
+        <article class="how-card reveal">
+          <span class="step-number">03</span>
+          <div class="how-icon">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="7" y="3" width="18" height="26" rx="4" stroke="currentColor" stroke-width="2"/><path d="M12 26h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m11.5 14 3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Install & enjoy</h3>
+          <p>Follow the official install steps. If you sideload, only allow installs from the trusted source you chose for that one download.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section container" id="faq">
+      <div class="faq-layout">
+        <div class="faq-intro reveal">
+          <span class="kicker">Good to know</span>
+          <h2>Questions,<br />answered.</h2>
+          <p>Still curious? The short version: free, safe, official, and no mod-APK nonsense.</p>
+          <a class="text-link" href="https://f-droid.org/en/docs/" target="_blank" rel="noopener noreferrer">Read the F-Droid guide <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>Are these MOD APKs or cracked apps?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. This is a directory of genuinely free and open-source apps. Every download button takes you to the official developer or project page. We do not host, modify, or distribute APK files.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Are the apps really free?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Yes. Every app in the library can be used without paying or subscribing. Some projects accept optional donations, but that's your choice — never a requirement.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Is it safe to download from here?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>We only link to official project websites, app stores, or release pages. That said, sideloading always carries some risk — only install apps you trust, and verify the source before enabling “install unknown apps.”</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Not for this site. Some individual apps may ask you to create an account for their own service, but browsing and searching freeall never requires one.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Why link to F-Droid so often?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>F-Droid is an independent, open-source Android app store that only ships free and open-source software. It's a great starting point for privacy-friendly apps and a useful alternative to the Play Store.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta container reveal">
+      <div class="final-cta-card">
+        <div class="final-orb final-orb-a" aria-hidden="true"></div>
+        <div class="final-orb final-orb-b" aria-hidden="true"></div>
+        <span class="kicker">Your phone called</span>
+        <h2>It wants better apps.</h2>
+        <p>Skip the bloat, the ads, and the sketchy downloads. Start with something genuinely good.</p>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="#apps">Browse all apps <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="btn btn-ghost" id="surpriseBtn" type="button"><span class="dice" aria-hidden="true">✦</span> Surprise me</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="freeall home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M7 23 16 6l9 17H7Z" fill="currentColor"/><circle cx="16" cy="24.5" r="2.5" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-name">freeall<span>.</span></span>
+        </a>
+        <p>Great apps. Zero price tag.<br />Made for people who like nice things and clean software.</p>
+        <div class="footer-socials">
+          <a href="https://f-droid.org/" target="_blank" rel="noopener noreferrer" aria-label="F-Droid">FD</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+          <a href="https://www.mozilla.org/" target="_blank" rel="noopener noreferrer" aria-label="Mozilla">MZ</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Browse</h4>
+        <a href="#apps">All apps</a>
+        <a href="#apps">Privacy picks</a>
+        <a href="#apps">Media & podcasts</a>
+        <a href="#apps">Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://f-droid.org/en/docs/" target="_blank" rel="noopener noreferrer">F-Droid guide</a>
+        <a href="https://www.android.com/security-center/" target="_blank" rel="noopener noreferrer">Android security</a>
+      </div>
+      <div class="footer-col">
+        <h4>Promise</h4>
+        <span>No mods or cracks</span>
+        <span>No hosted APK files</span>
+        <span>No sign-up walls</span>
+        <span>No shady mirrors</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> freeall. An independent app directory.</p>
+      <p>All trademarks belong to their respective owners. Download buttons lead to official sources.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="appModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close app details">
+        <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="ad-modal" id="adModal" aria-hidden="true">
+    <div class="ad-backdrop" data-close-ad></div>
+    <div class="ad-gate" role="dialog" aria-modal="true" aria-labelledby="adGateTitle">
+      <button class="ad-gate-close" type="button" data-close-ad aria-label="Close ad and cancel download">
+        <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="ad-gate-top">
+        <span class="ad-sponsored"><span class="ad-sponsored-dot" aria-hidden="true"></span><span id="adGateLabel">Sponsored</span></span>
+        <span class="ad-gate-timer" id="adGateTimer">5s</span>
+      </div>
+      <div class="ad-gate-creative" id="adGateCreative">
+        <div class="ad-gate-grid" aria-hidden="true"></div>
+        <span class="ad-gate-logo" aria-hidden="true">freeall<span>.</span></span>
+        <div class="ad-gate-orb" aria-hidden="true"></div>
+        <div class="ad-gate-copy">
+          <span class="ad-gate-kicker">A short break from the scroll</span>
+          <h2 id="adGateTitle">Your next favorite app is one short break away.</h2>
+          <p id="adGateBody">This ad keeps freeall free for everyone. No sign-up, no tricks — just good apps.</p>
+          <a class="ad-gate-cta" id="adGateCta" href="https://f-droid.org/" target="_blank" rel="noopener noreferrer">Explore F-Droid <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="ad-gate-progress" aria-hidden="true"><span id="adGateProgress"></span></div>
+      <div class="ad-gate-footer">
+        <div class="ad-gate-status-wrap">
+          <p class="ad-gate-status" id="adGateStatus">Your download unlocks in <strong>5s</strong></p>
+          <span class="ad-gate-note">Official download · Opens in a new tab</span>
+        </div>
+        <button class="ad-gate-continue" id="adGateContinue" type="button" disabled>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="5" y="9" width="10" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 9V6.8a2.5 2.5 0 0 1 5 0V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>Download locked</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

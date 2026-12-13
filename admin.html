@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>freeall admin — control room</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#07080a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d7ff64'/%3E%3Cpath d='M20 40 32 18l12 22H20Z' fill='%2307080a'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%2307080a'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body">
+  <div class="admin-noise" aria-hidden="true"></div>
+  <div class="admin-glow admin-glow-a" aria-hidden="true"></div>
+  <div class="admin-glow admin-glow-b" aria-hidden="true"></div>
+
+  <header class="admin-topbar" id="adminTopbar" hidden>
+    <div class="admin-container topbar-inner">
+      <a class="admin-brand" href="/" aria-label="freeall home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M7 23 16 6l9 17H7Z" fill="currentColor"/><circle cx="16" cy="24.5" r="2.5" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-name">freeall<span>.</span></span>
+        <span class="admin-chip">Admin</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="topbar-link" href="/" target="_blank" rel="noopener noreferrer">
+          View site
+          <svg viewBox="0 0 20 20" fill="none"><path d="M6 14 14 6M8 6h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="logout-btn" id="logoutBtn" type="button">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M8 3H4.5A1.5 1.5 0 0 0 3 4.5v11A1.5 1.5 0 0 0 4.5 17H8M12.5 6.5 16 10l-3.5 3.5M7 10h9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="login-view" id="loginView">
+      <div class="login-shell">
+        <div class="login-art">
+          <div class="login-art-grid" aria-hidden="true"></div>
+          <div class="login-brand">
+            <span class="brand-mark brand-mark-lg" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M7 23 16 6l9 17H7Z" fill="currentColor"/><circle cx="16" cy="24.5" r="2.5" fill="currentColor"/></svg>
+            </span>
+            <span class="brand-name">freeall<span>.</span></span>
+          </div>
+          <div class="login-art-copy">
+            <span class="eyebrow">Control room</span>
+            <h2>Curate the<br /><span>good stuff.</span></h2>
+            <p>Add official download links, tune the ad gate, and keep the collection fresh — all from one quiet dashboard.</p>
+          </div>
+          <div class="login-orbit" aria-hidden="true">
+            <span class="login-orbit-ring ring-a"></span>
+            <span class="login-orbit-ring ring-b"></span>
+            <span class="login-floating-card card-a">
+              <span class="mini-app-icon blue">FD</span>
+              <span><strong>F-Droid</strong><small>Official source</small></span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="m5 10 3 3 7-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="login-floating-card card-b">
+              <span class="mini-app-icon lime">OM</span>
+              <span><strong>Organic Maps</strong><small>Download link</small></span>
+              <span class="mini-pill">Live</span>
+            </span>
+            <span class="login-floating-card card-c">
+              <span class="ad-mini">AD</span>
+              <span><strong>Ad gate</strong><small>5s · enabled</small></span>
+            </span>
+          </div>
+          <p class="login-art-foot">Freeall admin · private access</p>
+        </div>
+
+        <div class="login-form-side">
+          <div class="login-form-wrap">
+            <div class="login-mobile-brand">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M7 23 16 6l9 17H7Z" fill="currentColor"/><circle cx="16" cy="24.5" r="2.5" fill="currentColor"/></svg>
+              </span>
+              <span class="brand-name">freeall<span>.</span></span>
+            </div>
+            <span class="eyebrow">Welcome back</span>
+            <h1>Unlock the<br />dashboard.</h1>
+            <p class="login-sub">Enter the admin password to manage apps, links, and the ad gate.</p>
+
+            <form id="loginForm" novalidate>
+              <label class="field-label" for="adminPassword">Admin password</label>
+              <div class="password-field">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10.5" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7.2a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="15.3" r="1.7" fill="currentColor"/></svg>
+                <input id="adminPassword" name="password" type="password" placeholder="Enter password" autocomplete="current-password" required />
+                <button class="reveal-password" id="revealPassword" type="button" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.7" stroke="currentColor" stroke-width="1.7"/></svg>
+                </button>
+              </div>
+              <p class="form-error" id="loginError" role="alert"></p>
+              <button class="btn-primary login-submit" id="loginSubmit" type="submit">
+                <span>Open dashboard</span>
+                <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+
+            <div class="login-foot">
+              <a href="/" class="back-link">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M16 10H4M9 5l-5 5 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Back to site
+              </a>
+              <span class="secure-note">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 17.5s6.5-2.8 6.5-8V4.7L10 2.2 3.5 4.7v4.8c0 5.2 6.5 8 6.5 8Z" stroke="currentColor" stroke-width="1.5"/><path d="m7.3 9.5 1.8 1.8 3.7-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Private session
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard" id="dashboard" hidden>
+      <div class="admin-container dashboard-inner">
+        <div class="dashboard-head">
+          <div>
+            <span class="eyebrow">Control room</span>
+            <h1>Good to see you.</h1>
+            <p>Manage the app library and the download experience.</p>
+          </div>
+          <div class="dashboard-head-actions">
+            <span class="save-state" id="saveState">
+              <span class="save-dot" aria-hidden="true"></span>
+              All changes saved
+            </span>
+            <button class="btn-primary save-btn" id="saveBtn" type="button" disabled>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 3h10l3 3v10.5A.5.5 0 0 1 16.5 17h-13a.5.5 0 0 1-.5-.5V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 3v5h7V3M6.5 17v-5h7v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              Save changes
+            </button>
+          </div>
+        </div>
+
+        <div class="stats-grid" id="statsGrid">
+          <article class="stat-card">
+            <div class="stat-top"><span>Total apps</span><span class="stat-icon">01</span></div>
+            <strong id="statApps">0</strong>
+            <small>in the public catalogue</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Categories</span><span class="stat-icon">02</span></div>
+            <strong id="statCategories">0</strong>
+            <small>ways to discover something new</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Featured</span><span class="stat-icon">03</span></div>
+            <strong id="statFeatured">0</strong>
+            <small>apps in the spotlight</small>
+          </article>
+          <article class="stat-card stat-ad">
+            <div class="stat-top"><span>Ad gate</span><span class="stat-icon">04</span></div>
+            <strong id="statAd">5s</strong>
+            <small id="statAdNote">enabled on downloads</small>
+          </article>
+        </div>
+
+        <div class="admin-card">
+          <div class="panel-topbar">
+            <div class="panel-tabs" role="tablist" aria-label="Admin sections">
+              <button class="panel-tab is-active" type="button" data-tab="apps" role="tab" aria-selected="true">
+                <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="3" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="11" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="11" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                Apps
+                <span class="tab-count" id="appsTabCount">0</span>
+              </button>
+              <button class="panel-tab" type="button" data-tab="ad" role="tab" aria-selected="false">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M3 8.5 12 4v12L3 11.5v-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m5.5 11.7 1.2 4.3M15 7.5c1.3.6 2 1.5 2 2.5s-.7 1.9-2 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Ad gate
+              </button>
+              <button class="panel-tab" type="button" data-tab="backup" role="tab" aria-selected="false">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 14v2.5h12V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Backup
+              </button>
+            </div>
+            <a class="catalog-file-note" id="catalogUpdated" href="/" target="_blank" rel="noopener noreferrer">Live catalogue</a>
+          </div>
+
+          <section class="tab-panel" id="appsPanel" role="tabpanel">
+            <div class="apps-toolbar">
+              <label class="admin-search">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                <span class="sr-only">Search apps</span>
+                <input id="adminSearch" type="search" placeholder="Search by app, category, or developer…" autocomplete="off" />
+              </label>
+              <button class="btn-secondary add-app-btn" id="addAppBtn" type="button">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                Add app
+              </button>
+            </div>
+            <div class="apps-table-head" aria-hidden="true">
+              <span>App</span>
+              <span>Category</span>
+              <span>Download link</span>
+              <span>Status</span>
+              <span></span>
+            </div>
+            <div class="apps-table" id="adminApps"></div>
+            <div class="admin-empty" id="adminEmpty" hidden>
+              <div class="admin-empty-icon">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 5v22M5 16h22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Nothing here yet</h3>
+              <p id="adminEmptyText">Add your first app to get the catalogue started.</p>
+              <button class="btn-secondary" id="emptyAddBtn" type="button">Add app</button>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="adPanel" role="tabpanel" hidden>
+            <div class="ad-layout">
+              <div class="ad-settings">
+                <div class="panel-heading">
+                  <span class="eyebrow">Download interstitial</span>
+                  <h2>Gate settings</h2>
+                  <p>The ad appears after a visitor taps a download link. The download unlocks when the timer ends.</p>
+                </div>
+
+                <div class="setting-row">
+                  <div>
+                    <strong>Enable ad gate</strong>
+                    <p>When off, download links open immediately.</p>
+                  </div>
+                  <label class="switch">
+                    <input id="adEnabled" type="checkbox" checked />
+                    <span class="switch-track"><span></span></span>
+                  </label>
+                </div>
+
+                <div class="form-grid ad-form-grid">
+                  <label class="form-field">
+                    <span>Unlock timer</span>
+                    <div class="input-suffix">
+                      <input id="adDuration" type="number" min="1" max="30" step="1" value="5" />
+                      <span>seconds</span>
+                    </div>
+                  </label>
+                  <label class="form-field">
+                    <span>Ad label</span>
+                    <input id="adLabel" type="text" maxlength="40" value="Sponsored" />
+                  </label>
+                  <label class="form-field form-field-wide">
+                    <span>Headline</span>
+                    <input id="adHeadline" type="text" maxlength="160" />
+                  </label>
+                  <label class="form-field form-field-wide">
+                    <span>Body copy</span>
+                    <textarea id="adBody" rows="3" maxlength="500"></textarea>
+                  </label>
+                  <label class="form-field">
+                    <span>CTA text</span>
+                    <input id="adCtaText" type="text" maxlength="60" />
+                  </label>
+                  <label class="form-field">
+                    <span>CTA link</span>
+                    <input id="adCtaUrl" type="url" placeholder="https://…" />
+                  </label>
+                  <label class="form-field form-field-wide">
+                    <span>Optional image URL</span>
+                    <input id="adImageUrl" type="url" placeholder="https://… (leave empty for gradient)" />
+                  </label>
+                  <label class="form-field">
+                    <span>Accent colour</span>
+                    <div class="color-input-wrap">
+                      <input id="adAccent" type="color" value="#d7ff64" />
+                      <span id="adAccentValue">#d7ff64</span>
+                    </div>
+                  </label>
+                </div>
+                <p class="ad-note">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M10 3.5 2.8 16h14.4L10 3.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 8v3M10 13.8v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                  This is a house-ad slot. Swap in a real ad network later if it complies with the network's policies.
+                </p>
+              </div>
+
+              <div class="ad-preview-side">
+                <span class="preview-label">Live preview</span>
+                <div class="ad-preview" id="adPreview">
+                  <div class="ad-preview-bg" id="adPreviewBg"></div>
+                  <div class="ad-preview-top">
+                    <span id="adPreviewLabel">Sponsored</span>
+                    <span class="ad-preview-timer">5s</span>
+                  </div>
+                  <div class="ad-preview-media">
+                    <span class="ad-preview-logo">freeall<span>.</span></span>
+                    <div class="ad-preview-orb" aria-hidden="true"></div>
+                  </div>
+                  <div class="ad-preview-copy">
+                    <h3 id="adPreviewHeadline">Your next favorite app is one short break away.</h3>
+                    <p id="adPreviewBody">This ad keeps freeall free for everyone. No sign-up, no tricks — just good apps.</p>
+                    <span class="ad-preview-cta" id="adPreviewCta">Explore F-Droid</span>
+                  </div>
+                  <div class="ad-preview-progress"><span id="adPreviewProgress"></span></div>
+                  <div class="ad-preview-footer">
+                    <span id="adPreviewStatus">Download unlocks in 5s</span>
+                    <span class="ad-preview-locked">Locked</span>
+                  </div>
+                </div>
+                <div class="ad-preview-note">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M10 17.5s6.5-2.8 6.5-8V4.7L10 2.2 3.5 4.7v4.8c0 5.2 6.5 8 6.5 8Z" stroke="currentColor" stroke-width="1.5"/><path d="m7.3 9.5 1.8 1.8 3.7-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Visitors only get the download button after the timer finishes.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="backupPanel" role="tabpanel" hidden>
+            <div class="backup-layout">
+              <div class="backup-copy">
+                <span class="eyebrow">Data portability</span>
+                <h2>Back up the whole thing.</h2>
+                <p>Export the catalogue as a JSON file, keep a copy somewhere safe, and import it again whenever you need. Your admin password is never included.</p>
+                <div class="backup-actions">
+                  <button class="btn-secondary" id="exportBtn" type="button">
+                    <svg viewBox="0 0 20 20" fill="none"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 14v2.5h12V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Export JSON
+                  </button>
+                  <label class="btn-secondary import-label">
+                    <svg viewBox="0 0 20 20" fill="none"><path d="M10 13V4M6.5 7.5 10 4l3.5 3.5M4 14v2.5h12V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Import JSON
+                    <input id="importInput" type="file" accept="application/json,.json" hidden />
+                  </label>
+                </div>
+                <p class="backup-hint" id="backupHint">Tip: export before making a big batch of changes.</p>
+              </div>
+              <div class="backup-stats">
+                <div class="backup-stat"><span>Apps</span><strong id="backupApps">0</strong></div>
+                <div class="backup-stat"><span>Categories</span><strong id="backupCategories">0</strong></div>
+                <div class="backup-stat"><span>Featured</span><strong id="backupFeatured">0</strong></div>
+                <div class="backup-stat"><span>Last saved</span><strong id="backupUpdated">—</strong></div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <p class="dashboard-foot">
+          Downloads open official project pages. freeall never hosts APK files.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div class="drawer-layer" id="drawerLayer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow" id="drawerKicker">New entry</span>
+          <h2 id="drawerTitle">Add an app</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-drawer aria-label="Close">
+          <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <form class="app-form" id="appForm" novalidate>
+        <input id="formId" name="id" type="hidden" />
+        <div class="form-grid">
+          <label class="form-field">
+            <span>App name <em>*</em></span>
+            <input id="formName" name="name" type="text" maxlength="100" required placeholder="e.g. F-Droid" />
+          </label>
+          <label class="form-field">
+            <span>Developer</span>
+            <input id="formDeveloper" name="developer" type="text" maxlength="100" placeholder="e.g. F-Droid Limited" />
+          </label>
+          <label class="form-field">
+            <span>Category</span>
+            <input id="formCategory" name="category" type="text" maxlength="50" list="categoryOptions" placeholder="e.g. Privacy" />
+            <datalist id="categoryOptions"></datalist>
+          </label>
+          <label class="form-field">
+            <span>Official download URL <em>*</em></span>
+            <input id="formUrl" name="url" type="url" required placeholder="https://official-site.com/download" />
+          </label>
+          <label class="form-field form-field-wide">
+            <span>One-line tagline</span>
+            <input id="formTagline" name="tagline" type="text" maxlength="220" placeholder="A short pitch shown on the app card." />
+          </label>
+          <label class="form-field form-field-wide">
+            <span>Description</span>
+            <textarea id="formDescription" name="description" rows="4" maxlength="3000" placeholder="A longer description for the app detail modal."></textarea>
+          </label>
+          <label class="form-field">
+            <span>Rating</span>
+            <input id="formRating" name="rating" type="number" min="0" max="5" step="0.1" value="4.5" />
+          </label>
+          <label class="form-field">
+            <span>Downloads label</span>
+            <input id="formDownloads" name="downloads" type="text" maxlength="30" placeholder="e.g. 10M+" />
+          </label>
+          <label class="form-field">
+            <span>Size</span>
+            <input id="formSize" name="size" type="text" maxlength="30" placeholder="e.g. 42 MB" />
+          </label>
+          <label class="form-field">
+            <span>Version</span>
+            <input id="formVersion" name="version" type="text" maxlength="30" placeholder="e.g. 1.2.3" />
+          </label>
+          <label class="form-field">
+            <span>License</span>
+            <input id="formLicense" name="license" type="text" maxlength="50" placeholder="e.g. GPLv3" />
+          </label>
+          <label class="form-field">
+            <span>Last updated</span>
+            <input id="formUpdated" name="updated" type="text" maxlength="40" placeholder="e.g. Jun 2026" />
+          </label>
+          <label class="form-field">
+            <span>Icon style</span>
+            <select id="formIcon" name="icon">
+              <option value="package">Package</option>
+              <option value="browser">Browser</option>
+              <option value="shield">Shield</option>
+              <option value="key">Key</option>
+              <option value="lock">Lock</option>
+              <option value="shieldKey">Shield key</option>
+              <option value="play">Play</option>
+              <option value="map">Map</option>
+              <option value="podcast">Podcast</option>
+              <option value="chat">Chat</option>
+              <option value="video">Video</option>
+              <option value="devices">Devices</option>
+              <option value="sync">Sync</option>
+              <option value="terminal">Terminal</option>
+              <option value="globe">Globe</option>
+              <option value="grid">Grid</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>Accent colours</span>
+            <div class="color-pair">
+              <input id="formColor1" name="color1" type="color" value="#1e88e5" aria-label="Primary colour" />
+              <input id="formColor2" name="color2" type="color" value="#5bb8ff" aria-label="Secondary colour" />
+              <span class="color-preview" id="colorPreview" aria-hidden="true"></span>
+            </div>
+          </label>
+          <label class="form-field form-field-wide">
+            <span>Features <small>one per line</small></span>
+            <textarea id="formFeatures" name="features" rows="3" placeholder="Works offline&#10;No ads or tracking"></textarea>
+          </label>
+          <label class="form-field form-field-wide">
+            <span>Tags <small>comma separated</small></span>
+            <input id="formTags" name="tags" type="text" placeholder="Privacy, Offline, Open source" />
+          </label>
+          <label class="check-field form-field-wide">
+            <input id="formFeatured" name="featured" type="checkbox" />
+            <span class="check-box" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Feature this app</strong><small>Show it near the top of the catalogue.</small></span>
+          </label>
+        </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <div class="drawer-actions">
+          <button class="btn-ghost" type="button" data-close-drawer>Cancel</button>
+          <button class="btn-primary" id="formSubmit" type="submit">Save app</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+
+  <div class="admin-toast" id="adminToast" role="status" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

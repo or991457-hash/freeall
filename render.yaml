@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: freeall
+    runtime: node
+    plan: starter
+    buildCommand: echo "No build step"
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: freeall-data
+      mountPath: /var/data
+      sizeGB: 1
