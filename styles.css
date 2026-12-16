@@ -2,6 +2,234 @@
    freeall — modern app discovery directory
    ========================================================= */
 
+/* Background Lab 3D Canvas */
+#bg-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+#bg-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Background Settings Panel */
+.bg-settings {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  max-height: 100vh;
+  background: rgba(7, 8, 10, 0.98);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 100;
+  padding: 24px;
+  color: #f4f5ef;
+  transition: transform 0.3s ease;
+  transform: translateX(100%);
+}
+
+.bg-settings.hidden {
+  display: none;
+}
+
+.bg-settings.is-open {
+  transform: translateX(0);
+}
+
+.bg-settings-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.bg-settings.is-open .bg-settings-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.bg-settings-panel {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.bg-settings-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.bg-settings-close {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #9ba0a9;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.bg-settings-close:hover {
+  color: #d7ff64;
+}
+
+.bg-settings-main {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.bg-label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9ba0a9;
+  margin-bottom: 8px;
+}
+
+.bg-preset-selector,
+.bg-speed-control,
+.bg-color-control,
+.bg-intensity-control,
+.bg-density-control,
+.bg-effects-control {
+  margin-bottom: 20px;
+}
+
+.bg-preset-select,
+.bg-speed-slider,
+.bg-glow-slider,
+.bg-density-slider {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  appearance: none;
+  outline: none;
+  margin-top: 4px;
+}
+
+.bg-preset-select option {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.bg-color-primary,
+.bg-color-secondary {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.bg-intensity-value,
+.bg-speed-value,
+.bg-density-value {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #9ba0a9;
+  text-align: right;
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #9ba0a9;
+  cursor: pointer;
+}
+
+.checkbox-group input {
+  accent-color: #d7ff64;
+}
+
+.bg-settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Add settings button to header */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+/* Add gear button after search */
+.settings-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.settings-btn:hover {
+  border-color: var(--line-strong);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+.settings-btn:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
+}
+
+.settings-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
 :root {
   --bg: #07080a;
   --bg-soft: #0b0d10;
@@ -412,18 +640,63 @@ p {
 }
 
 .btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 9px;
   height: 52px;
   padding: 0 21px;
-  border: 1px solid transparent;
-  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05) 38%, rgba(255, 255, 255, 0.025) 62%, rgba(255, 255, 255, 0.1));
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 14px rgba(255, 255, 255, 0.04),
+    0 10px 28px rgba(0, 0, 0, 0.35);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: -0.012em;
   transition: transform 0.25s var(--ease), background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Liquid glass: specular highlight + soft refraction glow */
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background:
+    radial-gradient(120% 90% at 20% 0%, rgba(255, 255, 255, 0.3), transparent 48%),
+    radial-gradient(90% 60% at 85% 100%, rgba(255, 255, 255, 0.1), transparent 55%);
+  pointer-events: none;
+}
+
+/* Liquid glass: light sheen that slides across on hover */
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -45%;
+  width: 34%;
+  transform: skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, left 0.65s var(--ease);
+}
+
+.btn:hover::after {
+  left: 115%;
+  opacity: 1;
 }
 
 .btn svg {
@@ -433,37 +706,62 @@ p {
 
 .btn:hover {
   transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 18px rgba(255, 255, 255, 0.06),
+    0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.985);
 }
 
 .btn-primary {
-  background: var(--lime);
+  border-color: rgba(232, 255, 160, 0.55);
+  background:
+    linear-gradient(180deg, rgba(232, 255, 160, 0.92), rgba(185, 235, 64, 0.55) 40%, rgba(185, 235, 64, 0.4) 62%, rgba(214, 248, 120, 0.8));
   color: #08090b;
-  box-shadow: 0 14px 36px rgba(185, 235, 64, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.2),
+    0 14px 36px rgba(185, 235, 64, 0.22);
 }
 
 .btn-primary:hover {
-  background: #e2ff8a;
-  box-shadow: 0 18px 48px rgba(185, 235, 64, 0.2);
+  border-color: rgba(240, 255, 190, 0.75);
+  background:
+    linear-gradient(180deg, rgba(240, 255, 190, 0.95), rgba(200, 245, 90, 0.65) 40%, rgba(200, 245, 90, 0.5) 62%, rgba(226, 255, 138, 0.88));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.25),
+    0 18px 48px rgba(185, 235, 64, 0.3);
 }
 
 .btn-ghost {
-  border-color: var(--line-strong);
-  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.14);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02) 55%, rgba(255, 255, 255, 0.06));
   color: var(--text);
 }
 
 .btn-ghost:hover {
-  border-color: rgba(255, 255, 255, 0.25);
-  background: rgba(255, 255, 255, 0.065);
+  border-color: rgba(255, 255, 255, 0.26);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.09));
 }
 
 .btn-light {
-  background: #0a0b0d;
+  border-color: rgba(255, 255, 255, 0.18);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.05) 50%, rgba(255, 255, 255, 0.02));
   color: var(--text);
 }
 
 .btn-light:hover {
-  background: #1a1c1f;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.08) 50%, rgba(255, 255, 255, 0.03));
 }
 
 .play-dot {
@@ -1231,25 +1529,39 @@ p {
 .chip {
   height: 36px;
   padding: 0 14px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 99px;
-  background: transparent;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03) 55%, rgba(255, 255, 255, 0.06));
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+    0 4px 14px rgba(0, 0, 0, 0.22);
   color: #8d929b;
   font-size: 10.5px;
   font-weight: 600;
-  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s var(--ease);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s var(--ease), box-shadow 0.2s ease;
 }
 
 .chip:hover {
-  border-color: var(--line-strong);
-  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.24);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05) 55%, rgba(255, 255, 255, 0.09));
   color: var(--text);
+  transform: translateY(-1px);
 }
 
 .chip.is-active {
-  border-color: var(--lime);
-  background: var(--lime);
+  border-color: rgba(232, 255, 160, 0.65);
+  background:
+    linear-gradient(180deg, rgba(232, 255, 160, 0.95), rgba(185, 235, 64, 0.6) 55%, rgba(200, 242, 80, 0.85));
   color: #090a0c;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.2),
+    0 6px 18px rgba(185, 235, 64, 0.28);
 }
 
 .reset-filter {
@@ -2941,10 +3253,25 @@ summary:focus-visible {
 
   .search-shortcut {
     min-width: 0;
-    width: 38px;
-    height: 38px;
+    width: 42px;
+    height: 42px;
     justify-content: center;
     padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 13px;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.08));
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    backdrop-filter: blur(14px) saturate(160%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.24),
+      0 4px 14px rgba(0, 0, 0, 0.28);
+    color: var(--text);
+  }
+
+  .search-shortcut svg {
+    width: 19px;
+    height: 19px;
   }
 
   .search-shortcut span,
